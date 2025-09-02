@@ -1,0 +1,22 @@
+POST http://localhost:3000/register
+Content-Type:application/json
+
+{
+    "username":"venkateshperupogu2",
+    "name":"venkatesh",
+    "password":"#Developer1234dev",
+    "gender":"male",
+    "location":"cherlagudipadu"
+};
+###
+POST http://localhost:3000/login
+Content-Type:application/json
+
+{
+    "username":"venkateshperupogu2",
+    "password":"#Developer1234dev"
+}
+###
+GET http://localhost:3000/
+###
+GET http://localhost:3000/start
